@@ -20,11 +20,11 @@ draft: false
 > 75kg x 5  
 >  85kg x 3
 
-| Set | Weight | Reps | 
-| :--- | :--- | :--- | 
-| **1** | 55kg | 9 | 
-| **2** | 75kg | 5 |
-| **3** | 85kg | 3 |
+| Set   | Weight | Reps |     |
+| :---- | :----- | :--- | --- |
+| **1** | 55kg   | 9    |     |
+| **2** | 75kg   | 5    |     |
+| **3** | 85kg   | 3    |     |
 
 ![55kg Sandbag Squat x 9](https://youtu.be/L6VV8-97SmU) 
 
