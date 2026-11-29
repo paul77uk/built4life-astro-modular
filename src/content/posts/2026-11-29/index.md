@@ -1,5 +1,6 @@
 ---
 title: "Sunday 29th November 2026" 
+description: ""
 date: 2026-11-29
 tags: []
 image: "[[2026-11-29.webp]]"

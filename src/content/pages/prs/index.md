@@ -46,7 +46,7 @@ draft: false
 > [!success] Personal Records 
 >  85kg x 3
 > 75kg x 5  
-> 55kg x 9  
+> 55kg x 10  
 
 ![85kg Sandbag Squat x 3](https://youtu.be/K5gA1-OHRnY) 
 
@@ -59,7 +59,7 @@ draft: false
 ## Sandbag Floor Press
 
 > [!success] Personal Records 
-> 55kg x 11
+> 55kg x 12
 
 ---
 
