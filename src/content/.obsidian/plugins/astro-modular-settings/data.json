@@ -101,7 +101,7 @@
       "linkedMentionsCompact": false
     },
     "graphView": {
-      "enabled": false,
+      "enabled": true,
       "showInSidebar": true,
       "maxNodes": 100,
       "showOrphanedPosts": true
@@ -130,10 +130,10 @@
   },
   "features": {
     "commandPalette": true,
-    "readingTime": false,
+    "readingTime": true,
     "linkedMentions": true,
     "linkedMentionsCompact": false,
-    "graphView": false,
+    "graphView": true,
     "postNavigation": true,
     "hideScrollBar": false,
     "scrollToTop": true,
