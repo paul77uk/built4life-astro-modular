@@ -16,15 +16,17 @@ draft: false
 ## Sandbag Squat 
 
 > [!success] Personal Records 
-> 55kg x 9  
+> 55kg x 10  
 > 75kg x 5  
 >  85kg x 3
 
-| Set   | Weight | Reps |     |
-| :---- | :----- | :--- | --- |
-| **1** | 55kg   | 9    |     |
-| **2** | 75kg   | 5    |     |
-| **3** | 85kg   | 3    |     |
+| Set   | Weight | Reps |    
+| :---- | :----- | :--- | 
+| **1** | 55kg   | 10   |     
+| **2** | 75kg   | 2    |     
+| **3** | 75kg   | 2    |     
+| **4** | 75kg   | 4    |     
+| **5** | 75kg   | 2    |        
 
 ![55kg Sandbag Squat x 9](https://youtu.be/L6VV8-97SmU) 
 

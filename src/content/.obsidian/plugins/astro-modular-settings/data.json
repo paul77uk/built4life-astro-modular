@@ -18,10 +18,12 @@
     "author": "Paul Vickers",
     "language": "en",
     "faviconThemeAdaptive": true,
-    "defaultOgImageAlt": "Astro Modular logo."
+    "defaultOgImageAlt": "Astro Modular logo.",
+    "homepageTitle": ""
   },
   "layout": {
-    "contentWidth": "45rem"
+    "contentWidth": "45rem",
+    "preserveCoverAspectRatio": true
   },
   "tableOfContents": {
     "enabled": true,
