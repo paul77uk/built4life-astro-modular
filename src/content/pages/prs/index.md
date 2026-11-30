@@ -13,14 +13,23 @@ draft: false
 ---
 ## Sandbag to Chest
 
+![[2026-11-30.webp]]
+
 > [!success] Personal Records 
 > 88kg x 3   
 > 75kg x 5  
-> 55kg x 5
+> 55kg x 5 
+
+> [!success] Rest Pause
+> 55kg x 5   
+> 55kg x 3  
+> 55kg x 3
 
 ![75kg Sandbag to Chest x 5](https://youtu.be/w3fH440UPF8) 
   
 ![55kg Sandbag to Chest x 5](https://youtu.be/MSNfo5qW18A) 
+
+![55kg Sandbag to Chest - Rest Pause](https://youtu.be/pJ4zMX9ftlY) 
   
 ---
 
