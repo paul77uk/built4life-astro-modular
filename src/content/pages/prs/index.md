@@ -30,7 +30,7 @@ draft: false
 ![55kg Sandbag to Chest x 5](https://youtu.be/MSNfo5qW18A) 
 
 ![55kg Sandbag to Chest - Rest Pause](https://youtu.be/pJ4zMX9ftlY) 
-  
+
 ---
 
 ## Sandbag Clean & Press
@@ -69,6 +69,11 @@ draft: false
 
 > [!success] Personal Records 
 > 55kg x 12
+
+> [!success] Rest Pause
+> 55kg x 8   
+> 55kg x 5  
+> 55kg x 4
 
 ---
 
