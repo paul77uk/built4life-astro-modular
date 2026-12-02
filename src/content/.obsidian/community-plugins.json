@@ -19,5 +19,6 @@
   "file-name-history",
   "vault-nickname",
   "image-converter",
-  "templater-obsidian"
+  "templater-obsidian",
+  "obsidian-linter"
 ]

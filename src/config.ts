@@ -318,7 +318,8 @@ export const siteConfig: SiteConfig = {
     showMobileMenu: true,
     // [CONFIG:NAVIGATION_PAGES]
     pages: [
-      { title: "Personal Records", url: "/prs" }
+      { title: "Personal Records", url: "/prs" },
+      { title: "Progression", url: "/progression" }
     ],
     // [CONFIG:NAVIGATION_SOCIAL]
     social: [],

@@ -45,6 +45,10 @@
       {
         "title": "Personal Records",
         "url": "/prs"
+      },
+      {
+        "title": "Progression",
+        "url": "/progression"
       }
     ],
     "social": []
@@ -132,7 +136,7 @@
   },
   "features": {
     "commandPalette": true,
-    "readingTime": true,
+    "readingTime": false,
     "linkedMentions": true,
     "linkedMentionsCompact": false,
     "graphView": true,
