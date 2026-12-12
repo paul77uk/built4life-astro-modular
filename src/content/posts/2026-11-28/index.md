@@ -12,14 +12,15 @@ targetKeyword: ""
 draft: false
 ---
 
-## Sandbag to Chest
+## **Sandbag to Chest**
 
-![[2026-11-28.webp]]
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 6 reps | **12–15 reps** |
+| **Total** | 12 reps (`6, 3, 3`) | **22–25 reps** |
 
-> [!success] Personal Records
-> 88kg x 3
-> 75kg x 5
-> 55kg x 5
+![[2026-11-30.webp]]
+
 
 | Set   | Weight | Reps |
 | :---- | :----- | :--- |

@@ -13,52 +13,50 @@ hideTOC: true
 draft: false
 ---
 
-## Sandbag to Chest
+## **Sandbag to Chest**
 
-![[2026-11-28.webp]]
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 7 reps | 12–15 reps |
+| **Total** | 13 reps (`7, 3, 3`) | 22–25 reps |
 
-> [!success] Personal Records 
-> 88kg x 3   
-> 75kg x 5  
-> 55kg x 5
+![[../pages/prs/2026-11-30.webp]]
 
-| Set   | Weight | Reps |  
-| :---- | :----- | :--- | 
-| **1** | 55kg   | 3    |
-| **2** | 75kg   | 3    | 
-| **3** | 55kg   | 5    |
-| **4** | 55kg   | 5    |  
 
-![75kg Sandbag to Chest x 5](https://youtu.be/aJ146X4q0JQ) 
-  
-![55kg Sandbag to Chest x 5](https://youtu.be/MSNfo5qW18A) 
-  
+| Set   | Weight | Reps |
+| :---- | :----- | :--- |
+| **1** | 55kg   | 7    |
+| **2** | 55kg   | 3    |
+| **3** | 55kg   | 3    |
+
+![75kg Sandbag to Chest x 5](https://youtu.be/krvOoz1Bo3g)
+
 ---
 
-## Sandbag Clean & Press
+## **Sandbag Floor Press**
 
-> [!success] Personal Records 
-> 55kg x 2
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 13 reps | 18–20 reps |
+| **Total** | 21 reps (`13, 4, 4`) | 32–36 reps |
 
 | Set | Weight | Reps | 
 | :--- | :--- | :--- | 
-| **1** | 55kg | 2 | 
-| **2** | 55kg | 2 |
-| **3** | 55kg | 2 |
-
-![55kg Sandbag Clean & Press x 2](https://youtu.be/ZzQ6vCZIyuM) 
+| **1** | 55kg | 13 | 
+| **2** | 55kg | 4 |
+| **3** | 55kg | 4 |
 
 ---
 
-## Sandbag Bearhug Hold
+## **Sandbag Bearhug Carry**
 
-> [!success] Personal Records 
-> 55kg x 1.00
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 32m | 90m |
+| **Total** | 64m (`32, 16, 16`) | 200-220m |
 
-| Set | Weight | Time | 
+| Set | Weight | Distance | 
 | :--- | :--- | :--- | 
-| **1** | 55kg | 1.00 | 
-| **2** | 55kg | 0.45 |
-
-![55kg Sandbag Hold x 1 minute](https://youtu.be/EGFsQL4bvtU) 
-	
+| **1** | 55kg | 32m | 
+| **2** | 55kg | 16m |
+| **3** | 55kg | 16m |
