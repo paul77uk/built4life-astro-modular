@@ -17,16 +17,18 @@ draft: false
 
 ![[2026-12-13-12h18m.webp]]
 
+**Records & Targets**
+
 | Metric    | Current Best (55kg)  | 75kg Unlock Target |     |
 | :-------- | :------------------- | :----------------- | --- |
 | **Set 1** | 11 reps              | 15+ reps           |     |
 | **Total** | 17 reps (`11, 3, 3`) | 28-32 reps         |     |
 
-| Set   | Weight | Reps |
-| :---- | :----- | :--- |
-| **1** | 55kg   | 11    |
-| **2** | 55kg   | 3   |
-| **3** | 55kg   | 3    |
+**Todays Results**
+
+| Weight | Reps |
+| :----- | :--- |
+| 55kg   | 17 reps (`11, 3, 3`) |
 
 ![55kg Sandbag Squat - Rest Pause](https://youtu.be/3m6r9fD0PEs)
 
@@ -36,16 +38,18 @@ draft: false
 
 ![[2026-12-13-12h14m.webp]]
 
+**Records & Targets**
+
 | Metric | Current Best (45kg) | 50kg Unlock Target |
 | :--- | :--- | :--- |
 | **Set 1** | 5 reps | 8-10 reps |
 | **Total** | 9 reps (`5, 2, 2`) | 15-18 reps |
 
-| Set   | Weight | Reps |
-| :---- | :----- | :--- |
-| **1** | 45kg   | 5  |
-| **2** | 45kg   | 2    |
-| **3** | 45kg   | 2    |
+**Todays Results**
+
+| Weight | Reps |
+| :----- | :--- |
+| 45kg   | 9 reps (`5, 2, 2`)  |
 
 ![45kg Clean & Press - Rest Pause](https://youtu.be/PfHr5rm7VrE)
 
@@ -53,15 +57,17 @@ draft: false
 
 ## **Sandbag To Shoulder**
 
+**Records & Targets**
+
 | Metric | Current Best (45kg) | 50kg Unlock Target |
 | :--- | :--- | :--- |
 | **Set 1** | 8 reps | 12+ reps |
 | **Total** | 16 reps (`8, 4, 4`) | 20-24 reps |
 
-| Set   | Weight | Reps |
-| :---- | :----- | :--- |
-| **1** | 45kg   | 8  |
-| **2** | 45kg   | 4    |
-| **3** | 45kg   | 4    |
+**Todays Results**
+
+| Weight | Reps |
+| :----- | :--- |
+| 45kg   | 16 reps (`8, 4, 4`) |
 
 ![](https://youtu.be/xiHIEB0YXfo)
