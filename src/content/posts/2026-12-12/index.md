@@ -9,7 +9,6 @@ image: "[[2026-11-30.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true
-hideTOC: true
 draft: false
 ---
 

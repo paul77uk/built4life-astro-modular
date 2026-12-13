@@ -59,19 +59,19 @@
     "placeholder": "Search posts",
     "search": {
       "posts": true,
-      "pages": false,
+      "pages": true,
       "projects": false,
       "docs": false
     },
     "sections": {
       "quickActions": true,
       "pages": true,
-      "social": true
+      "social": false
     },
     "quickActions": {
       "enabled": true,
       "toggleMode": true,
-      "graphView": true,
+      "graphView": false,
       "changeTheme": true
     }
   },
@@ -86,11 +86,11 @@
       "count": 7
     },
     "projects": {
-      "enabled": true,
+      "enabled": false,
       "count": 2
     },
     "docs": {
-      "enabled": true,
+      "enabled": false,
       "count": 3
     },
     "blurb": {
@@ -107,7 +107,7 @@
       "linkedMentionsCompact": false
     },
     "graphView": {
-      "enabled": true,
+      "enabled": false,
       "showInSidebar": true,
       "maxNodes": 100,
       "showOrphanedPosts": true
@@ -139,7 +139,7 @@
     "readingTime": false,
     "linkedMentions": true,
     "linkedMentionsCompact": false,
-    "graphView": true,
+    "graphView": false,
     "postNavigation": true,
     "hideScrollBar": false,
     "scrollToTop": true,
@@ -153,7 +153,7 @@
     "quickActions": {
       "enabled": true,
       "toggleMode": true,
-      "graphView": true,
+      "graphView": false,
       "changeTheme": true
     }
   },
@@ -216,8 +216,8 @@
     }
   },
   "optionalContentTypes": {
-    "projects": true,
-    "docs": true
+    "projects": false,
+    "docs": false
   },
   "availableThemes": "default",
   "customThemes": "",

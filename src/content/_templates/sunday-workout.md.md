@@ -13,56 +13,47 @@ targetKeyword: ""
 draft: false
 ---
 
-## Sandbag Squat 
+## **Sandbag Squat** 
 
-> [!success] Personal Records 
-> 55kg x 10  
-> 75kg x 5  
->  85kg x 3
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 10 reps | 15+ reps |
+| **Total** | 0 reps (`0, 0, 0`) | 28-32 reps |
 
-| Set   | Weight | Reps |    
-| :---- | :----- | :--- | 
-| **1** | 55kg   | 10   |     
-| **2** | 75kg   | 2    |     
-| **3** | 75kg   | 2    |     
-| **4** | 75kg   | 4    |     
-| **5** | 75kg   | 2    |        
+| Set   | Weight | Reps |
+| :---- | :----- | :--- |
+| **1** | 55kg   | 0    |
+| **2** | 55kg   | 0    |
+| **3** | 55kg   | 0    |      
 
 ![75kg Sandbag Squat x 4](https://youtu.be/3kJl28MQMw8) 
 
 ---
 
-## Sandbag Floor Press
+## **Sandbag Clean & Press**
 
-> [!success] Personal Records 
-> 55kg x 12
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 2 reps | 6-8 reps |
+| **Total** | 0 reps (`0, 0, 0`) | 12-14 reps |
 
 | Set   | Weight | Reps |     
 | :---- | :----- | :--- | 
-| **1** | 55kg   | 12   |     
-| **2** | 55kg   | 8    |     
-| **3** | 55kg   | 4    |     
-| **4** | 55kg   | 4    |     
-| **5** | 55kg   | 4    |     
-
-> [!note]
-> Last 4 sets did Rest Pause (about 10 - 20 secs rest between sets) so did 8, 4, 4, 4
+| **1** | 55kg   | 0  |     
+| **2** | 55kg   | 0    |     
+| **3** | 55kg   | 0    |     
 
 ---
 
 ## Sandbag To Shoulder
 
-> [!success] Personal Records 
-> 55kg x 6  
+| Metric | Current Best (55kg) | 75kg Unlock Target |
+| :--- | :--- | :--- |
+| **Set 1** | 4 reps | 10-12 reps |
+| **Total** | 8 reps (`4, 2, 2`) | 18-20 reps |
 
 | Set   | Weight | Reps |     
 | :---- | :----- | :--- | 
-| **1** | 55kg   | 4    |     
-| **2** | 55kg   | 2    |     
-| **3** | 55kg   | 2    |     
-| **4** | 55kg   | 2    |     
-
-> [!note]
-> Went Rest Pause on the Shouldering also, felt good, decent bit of cardio.
-
-![55kg Sandbag to Shoulder - Rest Pause](https://youtu.be/ki2GrimLSJs) 
+| **1** | 55kg   | 0  |     
+| **2** | 55kg   | 0    |     
+| **3** | 55kg   | 0    |    

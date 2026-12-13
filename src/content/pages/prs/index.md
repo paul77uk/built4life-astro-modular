@@ -21,17 +21,15 @@ draft: false
 > 75kg x 5
 > 55kg x 7
 
-## **Rest Pause**
+**Rest Pause**
 
-| Set   | Weight | Reps |
-| :---- | :----- | :--- |
-| **1** | 55kg   | 7    |
-| **2** | 55kg   | 3    |
-| **3** | 55kg   | 3    |
+| Weight | Reps |
+| :--- | :--- |
+| **55kg** | 13 reps (`7, 3, 3`) |
 
 ![75kg Sandbag to Chest x 5](https://youtu.be/w3fH440UPF8)
 
-![55kg Sandbag to Chest - Rest Pause](https://youtu.be/krvOoz1Bo3g)
+![](https://youtu.be/krvOoz1Bo3g)
 
 ---
 
@@ -40,7 +38,15 @@ draft: false
 > [!success] Personal Records
 > 55kg x 2
 
+ **Rest Pause**
+
+| Weight | Reps |
+| :--- | :--- |
+| **45kg** | 9 reps (`5, 2, 2`) |
+
 ![55kg Sandbag Clean & Press x 2](https://youtu.be/ZzQ6vCZIyuM)
+
+![45kg Clean & Press - Rest Pause](https://youtu.be/PfHr5rm7VrE)
 
 ---
 
@@ -58,13 +64,13 @@ draft: false
 > [!success] Personal Records
 >  85kg x 3
 > 75kg x 5
-> 55kg x 10
+> 55kg x 11
 
 ![85kg Sandbag Squat x 3](https://youtu.be/K5gA1-OHRnY)
 
 ![75kg Sandbag Squat x 5](https://youtu.be/_YzAgH53xAo)
 
-![55kg Sandbag Squat x 9](https://youtu.be/L6VV8-97SmU)
+![55kg Sandbag Squat - Rest Pause](https://youtu.be/3m6r9fD0PEs)
 
 ---
 
@@ -73,10 +79,11 @@ draft: false
 > [!success] Personal Records
 > 55kg x 12
 
-> [!success] Rest Pause
-> 55kg x 8
-> 55kg x 5
-> 55kg x 4
+**Rest Pause**
+
+| Weight | Reps |
+| :--- | :--- |
+| **45kg** | 21 reps (`13, 4, 4`) |
 
 ---
 
@@ -85,5 +92,12 @@ draft: false
 > [!success] Personal Records
 > 55kg x 6
 
+**Rest Pause**
+
+| Weight | Reps |
+| :--- | :--- |
+| **45kg** | 16 reps (`8, 4, 4`) |
+
 ![55kg Sandbag to Shoulder x 6](https://youtu.be/DsqQpVCH12k)
 
+![](https://youtu.be/xiHIEB0YXfo)
