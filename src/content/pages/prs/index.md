@@ -59,6 +59,16 @@ draft: false
 
 ---
 
+## **Sandbag Bearhug Carry**
+
+**Rest Pause**
+
+| Weight | Distance |
+| :--- | :--- |
+| **55kg** | 64m (`32, 16, 16`) |
+
+---
+
 ## Sandbag Squat
 
 > [!success] Personal Records
