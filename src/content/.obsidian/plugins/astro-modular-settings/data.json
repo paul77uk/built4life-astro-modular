@@ -71,7 +71,7 @@
     "quickActions": {
       "enabled": true,
       "toggleMode": true,
-      "graphView": false,
+      "graphView": true,
       "changeTheme": true
     }
   },
@@ -107,7 +107,7 @@
       "linkedMentionsCompact": false
     },
     "graphView": {
-      "enabled": false,
+      "enabled": true,
       "showInSidebar": true,
       "maxNodes": 100,
       "showOrphanedPosts": true
@@ -139,7 +139,7 @@
     "readingTime": false,
     "linkedMentions": true,
     "linkedMentionsCompact": false,
-    "graphView": false,
+    "graphView": true,
     "postNavigation": true,
     "hideScrollBar": false,
     "scrollToTop": true,
@@ -153,7 +153,7 @@
     "quickActions": {
       "enabled": true,
       "toggleMode": true,
-      "graphView": false,
+      "graphView": true,
       "changeTheme": true
     }
   },
@@ -216,8 +216,8 @@
     }
   },
   "optionalContentTypes": {
-    "projects": false,
-    "docs": false
+    "projects": true,
+    "docs": true
   },
   "availableThemes": "default",
   "customThemes": "",
