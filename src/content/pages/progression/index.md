@@ -1,3 +1,8 @@
+---
+title: Progression
+---
+
+
 # Sandbag Progression Roadmap
 
 ## How It Works
@@ -159,14 +164,14 @@
 
 ## Tier 5: 135kg Mastery *(2–2.5 Mins Rest)*
 
-| Exercise | 2-Set Target *(Heavy)* | 4-Set Target *(Straight Sets)* | Notes | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sandbag Squat** | **4–6 reps** | **6–8 reps** | Lap cleanly, brace hard, keep elbows tucked | [ ] Locked |
-| **Sandbag to Chest** | **4–6 reps** | **6–8 reps** | 3–4 reps Set 1 + crisp heavy singles/doubles | [ ] Locked |
-| **Bearhug Carry** | — | **60–80m total** *(4 × 15–20m)* | Crush bag to chest, keep shoulders packed | [ ] Locked |
-| **Sandbag Floor Press** | — | **4–6 reps** | Long-term upper-body pressing milestone | [ ] Locked |
-| **Sandbag to Shoulder** | — | **4–5 singles** | World-class odd-object milestone | [ ] Locked |
-| **Sandbag Clean & Press** | — | **2–4 push-press/jerk singles** | Optional max-strength test | [ ] Locked |
+| Exercise                  | 2-Set Target *(Heavy)* | 4-Set Target *(Straight Sets)*  | Notes                                        | Status     |
+| :------------------------ | :--------------------- | :------------------------------ | :------------------------------------------- | :--------- |
+| **Sandbag Squat**         | **4–6 reps**           | **6–8 reps**                    | Lap cleanly, brace hard, keep elbows tucked  | [ ] Locked |
+| **Sandbag to Chest**      | **4–6 reps**           | **6–8 reps**                    | 3–4 reps Set 1 + crisp heavy singles/doubles | [ ] Locked |
+| **Bearhug Carry**         | —                      | **60–80m total** *(4 × 15–20m)* | Crush bag to chest, keep shoulders packed    | [ ] Locked |
+| **Sandbag Floor Press**   | —                      | **4–6 reps**                    | Long-term upper-body pressing milestone      | [ ] Locked |
+| **Sandbag to Shoulder**   | —                      | **4–5 singles**                 | World-class odd-object milestone             | [ ] Locked |
+| **Sandbag Clean & Press** | —                      | **2–4 push-press/jerk singles** | Optional max-strength test                   | [ ] Locked |
 
 ---
 
