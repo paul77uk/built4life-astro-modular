@@ -5,58 +5,61 @@ date: <% tp.date.now("YYYY-MM-DD") %>
 description: ""
 tags:
   - sandbag
-image: "[[/posts/attachments/sandbag.webp]]"
+image: "[[2026-12-19.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true
-hideTOC: true
 draft: false
 ---
 
 ## **Sandbag to Chest**
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 7 reps | 12–15 reps |
-| **Total** | 13 reps (`7, 3, 3`) | 22–25 reps |
+| Metric    | Current Best (65kg) | 70kg Unlock Target |
+| :-------- | :------------------ | :----------------- |
+| **Set 1** | 4 reps              | 9–11 reps          |
+| **Total** | 13 reps             | 24–28 reps         |
 
-![[../pages/prs/2026-11-30.webp]]
+![[2026-12-19.webp]]
 
 
-| Set   | Weight | Reps |
-| :---- | :----- | :--- |
-| **1** | 55kg   | 7    |
-| **2** | 55kg   | 3    |
-| **3** | 55kg   | 3    |
+| Set    | Weight | Reps |
+| :----- | :----- | :--- |
+| **WU** | 45kg   | 3    |
+| **1**  | 65kg   | 4    |
+| **2**  | 65kg   | 3    |
+| **3**  | 65kg   | 3    |
+| **4**  | 65kg   | 3    |
 
-![75kg Sandbag to Chest x 5](https://youtu.be/krvOoz1Bo3g)
+![65kg Sandbag to Chest x 4](https://youtu.be/R1WDtkk59kU)
 
 ---
 
 ## **Sandbag Floor Press**
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 13 reps | 18–20 reps |
-| **Total** | 21 reps (`13, 4, 4`) | 32–36 reps |
+| Metric    | Current Best (65kg) | 70kg Unlock Target |
+| :-------- | :------------------ | :----------------- |
+| **Set 1** | 7 reps              | 12-14 reps         |
+| **Total** | 22 reps             | 32–36 reps         |
 
-| Set | Weight | Reps | 
-| :--- | :--- | :--- | 
-| **1** | 55kg | 13 | 
-| **2** | 55kg | 4 |
-| **3** | 55kg | 4 |
+| Set   | Weight | Reps |
+| :---- | :----- | :--- |
+| **1** | 65kg   | 7    |
+| **2** | 65kg   | 6    |
+| **3** | 65kg   | 5    |
+| **4** | 65kg   | 4    |
 
 ---
 
 ## **Sandbag Bearhug Carry**
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 32m | 90m |
-| **Total** | 64m (`32, 16, 16`) | 200-220m |
+| Metric    | Current Best (65kg) | 70kg Unlock Target |
+| :-------- | :------------------ | :----------------- |
+| **Set 1** | 12m                 | 75m                |
+| **Total** | 44m                 | 200m               |
 
-| Set | Weight | Distance | 
-| :--- | :--- | :--- | 
-| **1** | 55kg | 32m | 
-| **2** | 55kg | 16m |
-| **3** | 55kg | 16m |
+| Set   | Weight | Distance |
+| :---- | :----- | :------- |
+| **1** | 65kg   | 12m      |
+| **2** | 65kg   | 8m       |
+| **3** | 65kg   | 12m      |
+| **4** | 65kg   | 12m      |
