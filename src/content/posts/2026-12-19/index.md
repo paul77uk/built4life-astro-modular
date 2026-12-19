@@ -56,7 +56,7 @@ draft: false
 | Metric    | Current Best (65kg) | 70kg Unlock Target |
 | :-------- | :------------------ | :----------------- |
 | **Set 1** | 12m                 | 75m                |
-| **Total** | 64m                 | 200m               |
+| **Total** | 44m                 | 200m               |
 
 | Set   | Weight | Distance |
 | :---- | :----- | :------- |
