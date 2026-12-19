@@ -19,6 +19,7 @@ draft: false
 > [!success] Personal Records
 > 88kg x 3
 > 75kg x 5
+> 65kg x 4
 > 55kg x 7
 
 **Rest Pause**
