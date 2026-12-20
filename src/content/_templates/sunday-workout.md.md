@@ -4,7 +4,7 @@ title: "<% tp.date.now("dddd Do MMMM YYYY") %>"
 date: <% tp.date.now("YYYY-MM-DD") %>
 description: ""
 tags: []
-image: "[[2026-11-29.webp]]"
+image: "[[2026-12-20-11h23m.webp]]"
 imageAlt: ""
 imageOG: false
 hideCoverImage: true
@@ -12,48 +12,63 @@ hideTOC: false
 targetKeyword: ""
 draft: false
 ---
-
 ## **Sandbag Squat** 
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 10 reps | 15+ reps |
-| **Total** | 0 reps (`0, 0, 0`) | 28-32 reps |
+![[2026-12-20-11h16m.webp]]
+
+| Metric         | Current Best (45kg)       | 50kg Unlock Target |
+| :------------- | :------------------------ | :----------------- |
+| **Best Set**   | 5 reps                    | 9-10 reps          |
+| **Total**      | 21 reps (`5, 4, 4, 4, 4`) | 45–50 reps         |
 
 | Set   | Weight | Reps |
 | :---- | :----- | :--- |
-| **1** | 55kg   | 0    |
-| **2** | 55kg   | 0    |
-| **3** | 55kg   | 0    |      
+| **1** | 45kg   | 5    |
+| **2** | 45kg   | 4    |
+| **3** | 45kg   | 4    |
+| **4** | 45kg   | 4    |
+| **5** | 45kg   | 4    |
 
-![75kg Sandbag Squat x 4](https://youtu.be/3kJl28MQMw8) 
+![45kg Sandbag Squat ](https://youtu.be/VcRNSylQzqw) 
 
 ---
 
 ## **Sandbag Clean & Press**
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 2 reps | 6-8 reps |
-| **Total** | 0 reps (`0, 0, 0`) | 12-14 reps |
+![[2026-12-20-11h18m.webp]]
 
-| Set   | Weight | Reps |     
-| :---- | :----- | :--- | 
-| **1** | 55kg   | 0  |     
-| **2** | 55kg   | 0    |     
-| **3** | 55kg   | 0    |     
+| Metric       | Current Best (45kg) | 50kg Unlock Target |
+| :----------- | :------------------ | :----------------- |
+| **Best Set** | 3 reps              | 4-5 reps           |
+| **Total**    | 12 reps             | 20-24 reps         |
+
+| Set   | Weight | Reps |
+| :---- | :----- | :--- |
+| **1** | 45kg   | 3    |
+| **2** | 45kg   | 3    |
+| **3** | 45kg   | 3    |
+| **4** | 45kg   | 3    |
+| **5** | 45kg   | 0    |
+
+![45kg Cerebus Sandstone Clean & Press - cluster sets (3, 3, 3, 3) ](https://youtu.be/HW2DV5LOcPY) 
 
 ---
 
 ## Sandbag To Shoulder
 
-| Metric | Current Best (55kg) | 75kg Unlock Target |
-| :--- | :--- | :--- |
-| **Set 1** | 4 reps | 10-12 reps |
-| **Total** | 8 reps (`4, 2, 2`) | 18-20 reps |
+![[2026-12-20-11h23m.webp]]
 
-| Set   | Weight | Reps |     
-| :---- | :----- | :--- | 
-| **1** | 55kg   | 0  |     
-| **2** | 55kg   | 0    |     
-| **3** | 55kg   | 0    |    
+| Metric    | Current Best (45kg) | 50kg Unlock Target |
+| :-------- | :------------------ | :----------------- |
+| **Set 1** | 4 reps              | 6 reps             |
+| **Total** | 20 reps             | 28-32 reps         |
+
+| Set   | Weight | Reps |
+| :---- | :----- | :--- |
+| **1** | 45kg   | 4    |
+| **2** | 45kg   | 4    |
+| **3** | 45kg   | 4    |
+| **4** | 45kg   | 4    |
+| **5** | 45kg   | 4    |
+
+![ 45kg Cerebus Sandstone to Shoulder - cluster sets (4, 4, 4, 4, 4)](https://youtu.be/uA3bJsvbfJA)
