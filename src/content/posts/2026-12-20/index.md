@@ -1,6 +1,6 @@
 
 ---
-title: "Sunday 20th December 2026" 
+title: "Sunday 20th December 2026"
 date: 2026-12-20
 description: ""
 tags: []
@@ -12,7 +12,8 @@ hideTOC: false
 targetKeyword: ""
 draft: false
 ---
-## **Sandbag Squat** 
+
+## **Sandbag Squat**
 
 ![[2026-12-20-11h16m.webp]]
 
@@ -29,7 +30,7 @@ draft: false
 | **4** | 45kg   | 4    |
 | **5** | 45kg   | 4    |
 
-![45kg Sandbag Squat ](https://youtu.be/VcRNSylQzqw) 
+![45kg Sandbag Squat ](https://youtu.be/VcRNSylQzqw)
 
 ---
 
@@ -40,7 +41,7 @@ draft: false
 | Metric       | Current Best (45kg) | 50kg Unlock Target |
 | :----------- | :------------------ | :----------------- |
 | **Best Set** | 3 reps              | 4-5 reps           |
-| **Total**    | 12 reps             | 20-24 reps         |
+| **Total**    | 12 reps (`3, 3, 3, 3`) | 20-24 reps         |
 
 | Set   | Weight | Reps |
 | :---- | :----- | :--- |
@@ -50,7 +51,7 @@ draft: false
 | **4** | 45kg   | 3    |
 | **5** | 45kg   | 0    |
 
-![45kg Cerebus Sandstone Clean & Press - cluster sets (3, 3, 3, 3) ](https://youtu.be/HW2DV5LOcPY) 
+![45kg Cerebus Sandstone Clean & Press - cluster sets (3, 3, 3, 3) ](https://youtu.be/HW2DV5LOcPY)
 
 ---
 
@@ -60,8 +61,8 @@ draft: false
 
 | Metric    | Current Best (45kg) | 50kg Unlock Target |
 | :-------- | :------------------ | :----------------- |
-| **Set 1** | 4 reps              | 6 reps             |
-| **Total** | 20 reps             | 28-32 reps         |
+| **Best Set** | 4 reps              | 6 reps             |
+| **Total** | 20 reps (`4, 4, 4, 4, 4`) | 28-32 reps         |
 
 | Set   | Weight | Reps |
 | :---- | :----- | :--- |
