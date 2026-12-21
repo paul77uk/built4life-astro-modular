@@ -15,7 +15,7 @@ draft: false
 
 ## **Sandbag Squat**
 
-![[2026-12-20-11h16m.webp]]
+![[2026-12-20-11h20m.webp]]
 
 | Metric         | Current Best (45kg)       | 50kg Unlock Target |
 | :------------- | :------------------------ | :----------------- |
