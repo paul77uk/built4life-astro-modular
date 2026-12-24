@@ -5,7 +5,7 @@ date: 2026-12-24
 description: ""
 tags:
   - sandbag
-image: "[[2026-12-19.webp]]"
+image: "[[../2026-12-20/2026-12-20-11h20m.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true
@@ -14,12 +14,10 @@ draft: false
 
 ## **Sandbag to Chest**
 
-![[2026-12-19.webp]]
-
-| Metric    | Current Best (65kg) | 70kg Unlock Target |
-| :-------- | :------------------ | :----------------- |
+| Metric       | Current Best (65kg) | 70kg Unlock Target |
+| :----------- | :------------------ | :----------------- |
 | **Best Set** | 4 reps              | 9–11 reps          |
-| **Total** | 16 reps             | 24–28 reps         |
+| **Total**    | 16 reps             | 24–28 reps         |
 
 | Set    | Weight | Reps |
 | :----- | :----- | :--- |
@@ -30,16 +28,14 @@ draft: false
 | **4**  | 65kg   | 3    |
 | **5**  | 65kg   | 3    |
 
-![65kg Sandbag to Chest x 4](https://youtu.be/R1WDtkk59kU)
-
 ---
 
 ## **Dumbbell Floor Press**
 
 | Metric    | Current Best (60kg) | 75kg Unlock Target |
 | :-------- | :------------------ | :----------------- |
-| **Set 1** | 5 reps              | 12-14 reps         |
-| **Total** | 24 reps             | 32–36 reps         |
+| **Set 1** | 5 reps              | 14+ reps         |
+| **Total** | 20 reps             | 40-44 reps         |
 
 | Set   | Weight | Reps |
 | :---- | :----- | :--- |
@@ -56,11 +52,11 @@ draft: false
 | Metric    | Current Best (60kg) | 75kg Unlock Target |
 | :-------- | :------------------ | :----------------- |
 | **Set 1** | 20m                 | 75m                |
-| **Total** | 44m                 | 200m               |
+| **Total** | 64m                 | 180–200m               |
 
 | Set   | Weight | Distance |
 | :---- | :----- | :------- |
 | **1** | 60kg   | 20m      |
 | **2** | 60kg   | 16m       |
-| **3** | 65kg   | 12m      |
+| **3** | 65kg   | 16m      |
 | **4** | 65kg   | 12m      |
