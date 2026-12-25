@@ -1,12 +1,13 @@
 media:
-  input: src/content/posts
-  output: .
+  input: public/images
+  output: /images
 
 content:
   - name: posts
     label: Workout Posts
     type: collection
     path: src/content/posts
+    subfolders: true
     filename: "{fields.date}/index.md"
     view:
       fields: [ title, date ]
