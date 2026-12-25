@@ -17,3 +17,5 @@ draft: false
 | 2 | 40 | 8 | 55kg |
 
 ![](/images/vlcsnap-2026-12-25-11h28m06s707.png)
+
+![60kg Sandbag Squat x 6 ](https://youtu.be/CuYhlXqeJto)
