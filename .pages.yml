@@ -28,3 +28,8 @@ content:
       - name: body
         label: Post Content
         type: rich-text
+  - name: Personal Records
+    label: Personal Records
+    type: collection
+    path: src/content/pages/prs
+  

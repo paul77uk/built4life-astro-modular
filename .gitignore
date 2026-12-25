@@ -55,3 +55,6 @@ obsidian_askpass.sh
 
 # Playwright MCP scratch snapshots
 .playwright-mcp/
+
+.wrangler/
+worker-configuration.d.ts
