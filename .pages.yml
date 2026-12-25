@@ -1,6 +1,6 @@
 media:
-  input: public/images
-  output: /images
+  input: src/content/posts/attachments
+  output: /posts/attachments
 
 content:
   - name: posts
@@ -23,10 +23,6 @@ content:
       - name: description
         label: Description
         type: string
-      - name: tags
-        label: Tags
-        type: string
-        list: true
       - name: image
         label: Cover Image
         type: image
