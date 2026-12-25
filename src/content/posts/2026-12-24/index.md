@@ -5,7 +5,7 @@ date: 2026-12-24
 description: ""
 tags:
   - sandbag
-image: "[[../2026-12-20/2026-12-20-11h20m.webp]]"
+image: "[[2026-12-20-11h20m.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true

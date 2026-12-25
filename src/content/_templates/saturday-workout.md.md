@@ -5,7 +5,7 @@ date: <% tp.date.now("YYYY-MM-DD") %>
 description: ""
 tags:
   - sandbag
-image: "[[2026-12-19.webp]]"
+image: "[[../posts/2026-12-19/2026-12-19.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true
@@ -19,7 +19,7 @@ draft: false
 | **Set 1** | 4 reps              | 9–11 reps          |
 | **Total** | 13 reps             | 24–28 reps         |
 
-![[2026-12-19.webp]]
+![[../posts/2026-12-19/2026-12-19.webp]]
 
 
 | Set    | Weight | Reps |
