@@ -92,6 +92,7 @@ const projectsCollection = defineCollection({
     showTOC: z.boolean().optional(),
     draft: z.boolean().optional(),
     noIndex: z.boolean().optional(),
+    exercises: z.array(z.any()).optional(),
     featured: z.boolean().optional(),
   }),
 });
