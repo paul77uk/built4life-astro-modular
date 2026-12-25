@@ -1,0 +1,29 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: posts
+    label: Workout Posts
+    type: collection
+    path: src/content/posts
+    view:
+      fields: [ title, pubDate ]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: pubDate
+        label: Date
+        type: date
+        required: true
+      - name: description
+        label: Description
+        type: string
+      - name: image
+        label: Featured Image
+        type: image
+      - name: body
+        label: Post Content
+        type: rich-text
