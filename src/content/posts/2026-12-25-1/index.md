@@ -17,5 +17,5 @@ exercises:
       - set: "2"
         weight: 60kg
         reps: "5"
-    youtubeUrl: CuYhlXqeJto
+    youtubeUrl: https://youtu.be/Cc4OPPSnyHo
 ---
