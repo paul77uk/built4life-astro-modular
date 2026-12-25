@@ -4,7 +4,7 @@ title: "Friday 25th December 2026"
 date: 2026-12-25
 description: ""
 tags: []
-image: "[[2026-12-20-11h23m.webp]]"
+image: "[[2026-12-25-11h28m.webp]]"
 imageAlt: ""
 imageOG: false
 hideCoverImage: true
@@ -15,7 +15,7 @@ draft: false
 
 ## **Sandbag Squat**
 
-![[../posts/2026-12-20/2026-12-20-11h20m.webp]]
+![[2026-12-25-11h28m.webp]]
 
 | Metric         | Current Best (60kg)       | 80kg Unlock Target |
 | :------------- | :------------------------ | :----------------- |
@@ -29,13 +29,13 @@ draft: false
 | **3** | 60kg   | 5    |
 | **4** | 60kg   | 6    |
 
-![45kg Sandbag Squat ](https://youtu.be/VcRNSylQzqw)
+![60kg Sandbag Squat x 6 ](https://youtu.be/CuYhlXqeJto)
 
 ---
 
 ## **Kettlebell Clean & Press**
 
-![[../posts/2026-12-20/2026-12-20-11h18m.webp]]
+![[2026-12-25-14h00m.webp]]
 
 | Metric       | Current Best (44kg) | 60kg Unlock Target |
 | :----------- | :------------------ | :----------------- |
@@ -49,13 +49,13 @@ draft: false
 | **3** | 44kg   | 4    |
 | **4** | 44kg   | 4    |
 
-![45kg Cerebus Sandstone Clean & Press - cluster sets (3, 3, 3, 3) ](https://youtu.be/HW2DV5LOcPY)
+![44kg Kettlebells Clean & Press x 6 ](https://youtu.be/Cc4OPPSnyHo)
 
 ---
 
 ## Sandbag To Shoulder
 
-![[../posts/2026-12-20/2026-12-20-11h23m.webp]]
+![[2026-12-25-14h36m.webp]]
 
 | Metric    | Current Best (60kg) | 80kg Unlock Target |
 | :-------- | :------------------ | :----------------- |
@@ -69,4 +69,4 @@ draft: false
 | **3** | 60kg   | 2    |
 | **4** | 60kg   | 4    |
 
-![ 45kg Cerebus Sandstone to Shoulder - cluster sets (4, 4, 4, 4, 4)](https://youtu.be/uA3bJsvbfJA)
+![60kg Cerebus Sandstone to Shoulder x 4](https://youtu.be/wpYcMs1kElA)

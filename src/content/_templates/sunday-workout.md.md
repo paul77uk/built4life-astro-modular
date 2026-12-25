@@ -28,7 +28,7 @@ draft: false
 | **3** | 60kg   | 5    |
 | **4** | 60kg   | 6    |
 
-![45kg Sandbag Squat ](https://youtu.be/VcRNSylQzqw)
+![60kg Sandbag Squat x 6 ](https://youtu.be/CuYhlXqeJto)
 
 ---
 
