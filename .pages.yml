@@ -1,6 +1,7 @@
 media:
-  input: public/images
-  output: /images
+  media:
+  input: src/content/posts
+  output: .
 
 content:
   - name: posts
