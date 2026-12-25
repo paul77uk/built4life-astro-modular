@@ -1,5 +1,4 @@
 media:
-  media:
   input: src/content/posts
   output: .
 
@@ -8,28 +7,37 @@ content:
     label: Workout Posts
     type: collection
     path: src/content/posts
+    filename: "{fields.date}/index.md"
     view:
-      fields: [ title, pubDate ]
+      fields: [ title, date ]
     fields:
       - name: title
         label: Title
         type: string
         required: true
-      - name: pubDate
+      - name: date
         label: Date
         type: date
         required: true
       - name: description
         label: Description
         type: string
+      - name: tags
+        label: Tags
+        type: string
+        list: true
       - name: image
-        label: Featured Image
+        label: Cover Image
         type: image
+      - name: hideCoverImage
+        label: Hide Cover Image
+        type: boolean
+        default: true
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
       - name: body
         label: Post Content
         type: rich-text
-  - name: Personal Records
-    label: Personal Records
-    type: collection
-    path: src/content/pages/prs
   
