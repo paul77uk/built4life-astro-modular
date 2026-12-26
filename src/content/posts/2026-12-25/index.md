@@ -10,7 +10,7 @@ imageOG: false
 hideCoverImage: true
 hideTOC: false
 targetKeyword: ""
-draft: false
+draft: true
 ---
 
 ## **Sandbag Squat**

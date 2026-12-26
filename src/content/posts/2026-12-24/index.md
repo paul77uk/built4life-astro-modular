@@ -9,7 +9,7 @@ image: "[[2026-12-20-11h20m.webp]]"
 imageAlt: Sandbag workout session
 imageOG: true
 hideCoverImage: true
-draft: false
+draft: true
 ---
 
 ## **Sandbag to Chest**
