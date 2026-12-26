@@ -1,6 +1,6 @@
 
 ---
-title: "Saturday 19th December 2026" 
+title: "Saturday 19th December 2026"
 date: 2026-12-19
 description: ""
 tags:
@@ -14,21 +14,17 @@ draft: false
 
 ## **Sandbag to Chest**
 
-| Metric    | Current Best (65kg) | 70kg Unlock Target |
-| :-------- | :------------------ | :----------------- |
-| **Set 1** | 4 reps              | 9–11 reps          |
-| **Total** | 13 reps             | 24–28 reps         |
+![](2026-12-19.webp)
 
-![[2026-12-19.webp]]
-
-
-| Set    | Weight | Reps |
-| :----- | :----- | :--- |
-| **WU** | 45kg   | 3    |
-| **1**  | 65kg   | 4    |
-| **2**  | 65kg   | 3    |
-| **3**  | 65kg   | 3    |
-| **4**  | 65kg   | 3    |
+| Set          | Weight   | Reps        | 70kg Unlock Target |
+| :----------- | :------- | :---------- | ------------------ |
+| **WU**       | 45kg     | 3           | -                  |
+| **1**        | 65kg     | 4           | -                  |
+| **2**        | 65kg     | 3           | -                  |
+| **3**        | 65kg     | 3           | -                  |
+| **4**        | 65kg     | 3           | -                  |
+| **Best Set** | **65kg** | **4 reps**  | **9–11 reps**      |
+| **Total**    | **65kg** | **16 reps** | **24–28 reps**     |
 
 ![65kg Sandbag to Chest x 4](https://youtu.be/R1WDtkk59kU)
 
